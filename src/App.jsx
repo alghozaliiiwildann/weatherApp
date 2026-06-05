@@ -27,7 +27,7 @@ function App() {
     const getData = async () => {
       try {
         const response = await axios.get(
-          `http://api.weatherapi.com/v1/current.json?key=${API_KEY}&q=${city}&aqi=no`,
+          `https://api.weatherapi.com/v1/current.json?key=${API_KEY}&q=${city}&aqi=no`,
         );
         console.log(response.data);
         // SET VARIABEL weatherData KE response.data
